@@ -119,7 +119,7 @@ This helps push products from the same category higher in the result list.
 |-- server.js
 ```
 
-## 4. How data is processed
+<!-- ## 4. How data is processed
 
 ### Step 1: Store products in MongoDB
 
@@ -406,6 +406,6 @@ In this project:
 - category bonus makes results more relevant
 - frontend can show recommendations on the product page
 
-This provides a clean and practical recommendation module for a MERN e-commerce app.
+This provides a clean and practical recommendation module for a MERN e-commerce app. -->
 
 
