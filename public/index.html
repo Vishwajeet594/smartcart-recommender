@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartCart Recommender</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">SmartCart</p>
+        <h1>Product Recommendation System</h1>
+        <p class="subtitle">
+          Explore products and view related recommendations based on price,
+          rating, and category similarity.
+        </p>
+      </section>
+
+      <section class="grid">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Products</h2>
+            <button id="refreshButton">Refresh</button>
+          </div>
+          <div id="productList" class="product-list"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Recommendations</h2>
+          <div id="selectedProduct" class="selected-product">
+            Choose a product to see recommendations.
+          </div>
+          <div id="explanation" class="explanation"></div>
+          <div id="recommendationList" class="recommendation-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>
+
+
+
